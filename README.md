@@ -1,6 +1,6 @@
-# Portfolio - Especialista em Comunidades de Tecnologia
+# Portfolio
 
-Um portfolio pessoal inspirado em temas Tumblr, desenvolvido para ser hospedado em object storage (Magalu Cloud).
+Um portfolio pessoal inspirado em temas Tumblr, hospedado no Object Storage da Magalu Cloud).
 
 ## 🎨 Características
 
@@ -10,7 +10,7 @@ Um portfolio pessoal inspirado em temas Tumblr, desenvolvido para ser hospedado 
 - Estático (HTML/CSS/JS puro) - perfeito para object storage
 - Fácil de personalizar
 
-## 📁 Estrutura do Projeto
+## 📁 Estrutura do projeto
 
 ```
 portfolio/
@@ -22,7 +22,7 @@ portfolio/
 
 ## 🚀 Personalização
 
-### 1. Editar Informações Pessoais
+### 1. Editar informações pessoais
 
 Abra o arquivo `script.js` e edite o objeto `portfolioData`:
 
@@ -59,7 +59,7 @@ const portfolioData = {
 };
 ```
 
-### 2. Personalizar Cores
+### 2. Personalizar cores
 
 Edite as variáveis CSS no arquivo `styles.css`:
 
@@ -72,7 +72,7 @@ Edite as variáveis CSS no arquivo `styles.css`:
 }
 ```
 
-## 📤 Deploy no Magalu Cloud Object Storage
+## 📤 Deploy no Magalu Cloud - Object Storage
 
 ### Pré-requisitos
 
@@ -80,7 +80,7 @@ Edite as variáveis CSS no arquivo `styles.css`:
 2. Bucket de object storage criado
 3. Acesso configurado (chaves de API ou console web)
 
-### Passos para Deploy
+### Passos para deploy
 
 #### Opção 1: Via Console Web
 
@@ -124,57 +124,12 @@ aws s3 cp styles.css s3://$BUCKET_NAME/ --endpoint-url=$ENDPOINT
 aws s3 cp script.js s3://$BUCKET_NAME/ --endpoint-url=$ENDPOINT
 ```
 
-### Configurações Importantes
-
-1. **Index Document**: Configure `index.html` como documento padrão
-2. **Permissões**: Configure permissões públicas para leitura dos arquivos
-3. **CORS** (se necessário): Configure CORS se for fazer requisições de outros domínios
-4. **HTTPS**: Certifique-se de que o bucket está configurado para HTTPS
-
-### Teste Local
-
-Antes de fazer o deploy, teste localmente:
-
-```bash
-# Python 3
-python -m http.server 8000
-
-# Node.js (com http-server)
-npx http-server
-
-# Acesse http://localhost:8000
-```
-
-## 🎯 Próximos Passos
-
-1. Personalize o conteúdo em `script.js`
-2. Adicione seus podcasts, cursos e artigos
-3. Configure suas redes sociais
-4. Teste localmente
-5. Faça o deploy no Magalu Cloud
-6. Compartilhe seu portfolio! 🎉
-
 ## 📝 Notas
 
 - O site é totalmente estático, não requer servidor
 - Todos os dados estão no arquivo `script.js` para fácil edição
 - O design é responsivo e funciona em todos os dispositivos
 - Não há dependências externas além das fontes do Google Fonts
-
-## 🐛 Troubleshooting
-
-**Problema**: Página não carrega após deploy
-- Verifique se o `index.html` está configurado como index document
-- Verifique as permissões do bucket
-- Verifique se os arquivos foram enviados corretamente
-
-**Problema**: Estilos não aparecem
-- Verifique se o caminho do `styles.css` está correto
-- Verifique as permissões de leitura do arquivo CSS
-
-**Problema**: JavaScript não funciona
-- Verifique o console do navegador para erros
-- Verifique se o `script.js` foi carregado corretamente
 
 ## 📄 Licença
 
@@ -183,3 +138,4 @@ Este projeto é de código aberto e está disponível para uso pessoal e comerci
 ---
 
 Feito com ❤️ para comunidades de tecnologia
+
